@@ -1,8 +1,8 @@
 h1{
-    colo: red ;
+    color:firebrick ;
     text-transform:uppercase;
 }
 
 img{
-    with:20;
+    width:20px;
 }
